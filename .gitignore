@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+backend/venv/
+admin-web/
+android/
+scripts/
+
+# Documentation
+*.md
+!README.md
+backend/README.md
+
+# Python
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+backend/.env
+user_flow_diagram.py
+backend/setup.py
+backend/setup_gemini.py
+
+# Expo & Tools
+.expo/
+web-build/
+expo-env.d.ts
+.bolt/
+.vscode/
+
+# Build outputs
+dist/
+admin-web/dist/
+android/app/build/
+android/.gradle/
+ios/build/
+
+# Native keys and provision profiles
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Environment files (Sensitive - NEVER UPLOAD TO GITHUB)
+.env
+.env*.local
+admin-web/.env
+backend/.env
+
+# Logs and debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.metro-health-check*
+test_output.txt
+test-report.html
+result.json
+
+# macOS
+.DS_Store
+
+# TypeScript
+*.tsbuildinfo
+

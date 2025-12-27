@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Clarity",
+    "slug": "clarity",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "clarity",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.clarity.app"
+    },
+    "android": {
+      "package": "com.clarity.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#3b82f6"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": ["expo-router", "expo-font", "expo-web-browser", "expo-notifications"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
